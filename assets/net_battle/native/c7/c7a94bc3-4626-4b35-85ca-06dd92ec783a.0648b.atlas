@@ -1,0 +1,97 @@
+
+qiang.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+02
+  rotate: true
+  xy: 167, 170
+  size: 168, 144
+  orig: 168, 168
+  offset: 0, 14
+  index: -1
+huoqiang_0
+  rotate: false
+  xy: 313, 186
+  size: 147, 152
+  orig: 240, 171
+  offset: 58, 10
+  index: -1
+huoqiang_1
+  rotate: false
+  xy: 360, 340
+  size: 144, 152
+  orig: 240, 171
+  offset: 53, 3
+  index: -1
+huoqiang_10
+  rotate: true
+  xy: 2, 304
+  size: 188, 160
+  orig: 240, 171
+  offset: 37, 3
+  index: -1
+huoqiang_12
+  rotate: false
+  xy: 164, 340
+  size: 194, 152
+  orig: 240, 171
+  offset: 18, 9
+  index: -1
+huoqiang_13
+  rotate: true
+  xy: 176, 6
+  size: 162, 145
+  orig: 240, 171
+  offset: 40, 15
+  index: -1
+huoqiang_15
+  rotate: false
+  xy: 506, 376
+  size: 157, 116
+  orig: 240, 171
+  offset: 16, 43
+  index: -1
+huoqiang_16
+  rotate: false
+  xy: 2, 2
+  size: 172, 115
+  orig: 240, 171
+  offset: 8, 43
+  index: -1
+huoqiang_3
+  rotate: true
+  xy: 323, 38
+  size: 146, 145
+  orig: 240, 171
+  offset: 51, 0
+  index: -1
+huoqiang_4
+  rotate: false
+  xy: 462, 195
+  size: 134, 143
+  orig: 240, 171
+  offset: 49, 0
+  index: -1
+huoqiang_6
+  rotate: false
+  xy: 470, 58
+  size: 129, 135
+  orig: 240, 171
+  offset: 36, 0
+  index: -1
+huoqiang_7
+  rotate: false
+  xy: 598, 237
+  size: 127, 137
+  orig: 240, 171
+  offset: 25, 0
+  index: -1
+huoqiang_9
+  rotate: true
+  xy: 2, 119
+  size: 183, 163
+  orig: 240, 171
+  offset: 47, 1
+  index: -1

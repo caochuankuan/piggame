@@ -1,0 +1,20 @@
+
+kk.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10
+  rotate: false
+  xy: 663, 29
+  size: 38, 40
+  orig: 40, 42
+  offset: 1, 1
+  index: -1
+kk_0
+  rotate: false
+  xy: 2, 2
+  size: 659, 67
+  orig: 692, 97
+  offset: 16, 14
+  index: -1

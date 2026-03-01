@@ -1,0 +1,62 @@
+
+jinzhi.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jinzi_0
+  rotate: false
+  xy: 92, 94
+  size: 88, 88
+  orig: 105, 105
+  offset: 7, 7
+  index: -1
+jinzi_1
+  rotate: false
+  xy: 92, 4
+  size: 88, 88
+  orig: 105, 105
+  offset: 7, 7
+  index: -1
+jinzi_2
+  rotate: false
+  xy: 182, 94
+  size: 88, 88
+  orig: 105, 105
+  offset: 7, 8
+  index: -1
+jinzi_3
+  rotate: false
+  xy: 182, 4
+  size: 88, 88
+  orig: 105, 105
+  offset: 7, 8
+  index: -1
+jinzi_4
+  rotate: false
+  xy: 2, 93
+  size: 88, 89
+  orig: 105, 105
+  offset: 7, 8
+  index: -1
+jinzi_5
+  rotate: true
+  xy: 2, 2
+  size: 89, 88
+  orig: 105, 105
+  offset: 7, 8
+  index: -1
+jinzi_6
+  rotate: false
+  xy: 272, 94
+  size: 88, 88
+  orig: 105, 105
+  offset: 8, 8
+  index: -1
+jinzi_7
+  rotate: false
+  xy: 272, 4
+  size: 88, 88
+  orig: 105, 105
+  offset: 8, 8
+  index: -1

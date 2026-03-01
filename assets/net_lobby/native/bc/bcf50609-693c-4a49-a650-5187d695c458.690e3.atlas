@@ -1,0 +1,13 @@
+
+skeleton.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xinguang_00000
+  rotate: false
+  xy: 2, 2
+  size: 116, 107
+  orig: 150, 150
+  offset: 20, 24
+  index: -1

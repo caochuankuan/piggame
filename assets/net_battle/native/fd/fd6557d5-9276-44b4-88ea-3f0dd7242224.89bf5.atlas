@@ -1,0 +1,83 @@
+
+three.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20240717-101346
+  rotate: false
+  xy: 2, 235
+  size: 60, 275
+  orig: 70, 301
+  offset: 5, 16
+  index: -1
+luoji3_0
+  rotate: true
+  xy: 140, 443
+  size: 67, 237
+  orig: 92, 237
+  offset: 13, 0
+  index: -1
+luoji3_1
+  rotate: true
+  xy: 142, 2
+  size: 69, 221
+  orig: 92, 237
+  offset: 11, 16
+  index: -1
+luoji3_2
+  rotate: false
+  xy: 142, 73
+  size: 68, 225
+  orig: 92, 237
+  offset: 13, 12
+  index: -1
+luoji3_3
+  rotate: false
+  xy: 72, 47
+  size: 68, 229
+  orig: 92, 237
+  offset: 13, 8
+  index: -1
+luoji3_4
+  rotate: false
+  xy: 212, 73
+  size: 68, 225
+  orig: 92, 237
+  offset: 13, 12
+  index: -1
+luoji3_5
+  rotate: true
+  xy: 140, 300
+  size: 68, 232
+  orig: 92, 237
+  offset: 12, 5
+  index: -1
+luoji3_6
+  rotate: false
+  xy: 64, 278
+  size: 74, 232
+  orig: 92, 237
+  offset: 12, 5
+  index: -1
+luoji3_7
+  rotate: true
+  xy: 140, 370
+  size: 71, 232
+  orig: 92, 237
+  offset: 13, 5
+  index: -1
+luoji3_8
+  rotate: false
+  xy: 282, 77
+  size: 68, 221
+  orig: 92, 237
+  offset: 13, 16
+  index: -1
+luoji3_9
+  rotate: false
+  xy: 2, 2
+  size: 68, 231
+  orig: 92, 237
+  offset: 13, 6
+  index: -1

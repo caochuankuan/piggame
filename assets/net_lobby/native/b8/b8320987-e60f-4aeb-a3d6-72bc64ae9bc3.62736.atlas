@@ -1,0 +1,138 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bj/bj_10
+  rotate: true
+  xy: 260, 5
+  size: 306, 253
+  orig: 340, 301
+  offset: 16, 30
+  index: -1
+bj/bj_11
+  rotate: false
+  xy: 575, 614
+  size: 307, 254
+  orig: 340, 301
+  offset: 15, 30
+  index: -1
+bj/bj_13
+  rotate: true
+  xy: 2, 3
+  size: 306, 253
+  orig: 340, 301
+  offset: 16, 32
+  index: -1
+bj/bj_14
+  rotate: true
+  xy: 573, 255
+  size: 306, 255
+  orig: 340, 301
+  offset: 16, 31
+  index: -1
+bj/bj_16
+  rotate: true
+  xy: 2, 311
+  size: 306, 256
+  orig: 340, 301
+  offset: 16, 32
+  index: -1
+bj/bj_17
+  rotate: true
+  xy: 316, 563
+  size: 305, 257
+  orig: 340, 301
+  offset: 16, 32
+  index: -1
+bj/bj_20
+  rotate: false
+  xy: 2, 619
+  size: 312, 249
+  orig: 340, 301
+  offset: 9, 32
+  index: -1
+bj/bj_22
+  rotate: false
+  xy: 260, 313
+  size: 311, 248
+  orig: 340, 301
+  offset: 10, 32
+  index: -1
+bj/bj_9
+  rotate: false
+  xy: 515, 2
+  size: 306, 251
+  orig: 340, 301
+  offset: 16, 30
+  index: -1
+
+skeleton2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bj/bj_0
+  rotate: false
+  xy: 2, 3
+  size: 309, 238
+  orig: 340, 301
+  offset: 12, 31
+  index: -1
+bj/bj_1
+  rotate: false
+  xy: 313, 3
+  size: 308, 240
+  orig: 340, 301
+  offset: 13, 30
+  index: -1
+bj/bj_19
+  rotate: false
+  xy: 314, 488
+  size: 309, 248
+  orig: 340, 301
+  offset: 12, 32
+  index: -1
+bj/bj_23
+  rotate: false
+  xy: 2, 488
+  size: 310, 248
+  orig: 340, 301
+  offset: 11, 32
+  index: -1
+bj/bj_24
+  rotate: false
+  xy: 623, 2
+  size: 309, 238
+  orig: 340, 301
+  offset: 12, 31
+  index: -1
+bj/bj_3
+  rotate: false
+  xy: 313, 245
+  size: 308, 241
+  orig: 340, 301
+  offset: 13, 30
+  index: -1
+bj/bj_4
+  rotate: false
+  xy: 2, 243
+  size: 309, 243
+  orig: 340, 301
+  offset: 13, 29
+  index: -1
+bj/bj_6
+  rotate: false
+  xy: 625, 242
+  size: 308, 245
+  orig: 340, 301
+  offset: 14, 30
+  index: -1
+bj/bj_7
+  rotate: false
+  xy: 625, 489
+  size: 307, 247
+  orig: 340, 301
+  offset: 15, 30
+  index: -1

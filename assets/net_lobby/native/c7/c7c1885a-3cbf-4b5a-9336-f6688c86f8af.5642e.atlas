@@ -1,0 +1,13 @@
+
+saoguang3.png
+size: 34,61
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu
+  rotate: false
+  xy: 2, 2
+  size: 30, 57
+  orig: 34, 61
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,118 @@
+
+shanzi.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+扇子/05
+  rotate: false
+  xy: 2, 84
+  size: 80, 166
+  orig: 80, 168
+  offset: 0, 2
+  index: -1
+扇子/shanzi_0
+  rotate: false
+  xy: 439, 2
+  size: 68, 119
+  orig: 131, 191
+  offset: 41, 20
+  index: -1
+扇子/shanzi_11
+  rotate: false
+  xy: 84, 87
+  size: 76, 163
+  orig: 131, 191
+  offset: 41, 20
+  index: -1
+扇子/shanzi_12
+  rotate: false
+  xy: 371, 123
+  size: 69, 127
+  orig: 131, 191
+  offset: 44, 21
+  index: -1
+扇子/shanzi_14
+  rotate: true
+  xy: 110, 9
+  size: 76, 111
+  orig: 131, 191
+  offset: 30, 29
+  index: -1
+扇子/shanzi_15
+  rotate: true
+  xy: 2, 4
+  size: 78, 106
+  orig: 131, 191
+  offset: 28, 37
+  index: -1
+扇子/shanzi_17
+  rotate: false
+  xy: 711, 48
+  size: 75, 96
+  orig: 131, 191
+  offset: 28, 53
+  index: -1
+扇子/shanzi_18
+  rotate: true
+  xy: 223, 14
+  size: 76, 108
+  orig: 131, 191
+  offset: 28, 35
+  index: -1
+扇子/shanzi_2
+  rotate: false
+  xy: 509, 7
+  size: 97, 117
+  orig: 131, 191
+  offset: 11, 31
+  index: -1
+扇子/shanzi_20
+  rotate: true
+  xy: 333, 16
+  size: 75, 104
+  orig: 131, 191
+  offset: 28, 44
+  index: -1
+扇子/shanzi_21
+  rotate: false
+  xy: 663, 146
+  size: 74, 104
+  orig: 131, 191
+  offset: 28, 48
+  index: -1
+扇子/shanzi_3
+  rotate: false
+  xy: 608, 16
+  size: 101, 116
+  orig: 131, 191
+  offset: 7, 36
+  index: -1
+扇子/shanzi_5
+  rotate: false
+  xy: 558, 134
+  size: 103, 116
+  orig: 131, 191
+  offset: 4, 45
+  index: -1
+扇子/shanzi_6
+  rotate: false
+  xy: 442, 126
+  size: 114, 124
+  orig: 131, 191
+  offset: 4, 43
+  index: -1
+扇子/shanzi_8
+  rotate: false
+  xy: 261, 93
+  size: 108, 157
+  orig: 131, 191
+  offset: 8, 17
+  index: -1
+扇子/shanzi_9
+  rotate: false
+  xy: 162, 92
+  size: 97, 158
+  orig: 131, 191
+  offset: 16, 18
+  index: -1

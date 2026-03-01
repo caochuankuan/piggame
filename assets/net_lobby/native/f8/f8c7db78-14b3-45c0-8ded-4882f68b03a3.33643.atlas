@@ -1,0 +1,48 @@
+
+qiyuan.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: true
+  xy: 97, 16
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+hezi
+  rotate: true
+  xy: 97, 25
+  size: 95, 62
+  orig: 97, 64
+  offset: 1, 1
+  index: -1
+lingdang
+  rotate: false
+  xy: 213, 9
+  size: 46, 50
+  orig: 48, 52
+  offset: 1, 1
+  index: -1
+wupin1
+  rotate: false
+  xy: 213, 61
+  size: 57, 59
+  orig: 59, 61
+  offset: 1, 1
+  index: -1
+wupin2
+  rotate: false
+  xy: 161, 25
+  size: 50, 95
+  orig: 53, 97
+  offset: 1, 1
+  index: -1
+wupin3
+  rotate: true
+  xy: 2, 2
+  size: 118, 93
+  orig: 121, 96
+  offset: 2, 1
+  index: -1

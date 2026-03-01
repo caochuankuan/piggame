@@ -1,0 +1,111 @@
+
+one.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20240717-101322
+  rotate: true
+  xy: 2, 374
+  size: 56, 274
+  orig: 70, 301
+  offset: 7, 18
+  index: -1
+luoji_0
+  rotate: true
+  xy: 278, 374
+  size: 56, 218
+  orig: 84, 236
+  offset: 15, 8
+  index: -1
+luoji_1
+  rotate: true
+  xy: 2, 315
+  size: 57, 217
+  orig: 84, 236
+  offset: 14, 8
+  index: -1
+luoji_10
+  rotate: true
+  xy: 2, 69
+  size: 60, 222
+  orig: 84, 236
+  offset: 12, 6
+  index: -1
+luoji_11
+  rotate: true
+  xy: 226, 67
+  size: 60, 222
+  orig: 84, 236
+  offset: 12, 6
+  index: -1
+luoji_12
+  rotate: true
+  xy: 225, 193
+  size: 59, 221
+  orig: 84, 236
+  offset: 13, 7
+  index: -1
+luoji_13
+  rotate: true
+  xy: 219, 254
+  size: 58, 218
+  orig: 84, 236
+  offset: 14, 8
+  index: -1
+luoji_2
+  rotate: true
+  xy: 2, 254
+  size: 59, 215
+  orig: 84, 236
+  offset: 14, 8
+  index: -1
+luoji_3
+  rotate: false
+  xy: 448, 156
+  size: 60, 216
+  orig: 84, 236
+  offset: 13, 7
+  index: -1
+luoji_4
+  rotate: true
+  xy: 221, 314
+  size: 58, 215
+  orig: 84, 236
+  offset: 15, 8
+  index: -1
+luoji_5
+  rotate: true
+  xy: 226, 129
+  size: 62, 217
+  orig: 84, 236
+  offset: 11, 8
+  index: -1
+luoji_6
+  rotate: true
+  xy: 226, 2
+  size: 63, 218
+  orig: 84, 236
+  offset: 11, 8
+  index: -1
+luoji_7
+  rotate: true
+  xy: 2, 193
+  size: 59, 221
+  orig: 84, 236
+  offset: 14, 6
+  index: -1
+luoji_8
+  rotate: true
+  xy: 2, 131
+  size: 60, 222
+  orig: 84, 236
+  offset: 13, 6
+  index: -1
+luoji_9
+  rotate: true
+  xy: 2, 6
+  size: 61, 222
+  orig: 84, 236
+  offset: 12, 6
+  index: -1

@@ -1,0 +1,27 @@
+
+skeleton.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lizi_00000
+  rotate: true
+  xy: 5, 5
+  size: 84, 133
+  orig: 125, 200
+  offset: 22, 22
+  index: -1
+quanquna_00000
+  rotate: false
+  xy: 5, 272
+  size: 177, 177
+  orig: 200, 200
+  offset: 11, 8
+  index: -1
+quanuqna2_00000
+  rotate: false
+  xy: 5, 93
+  size: 175, 175
+  orig: 200, 200
+  offset: 12, 9
+  index: -1

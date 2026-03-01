@@ -1,0 +1,13 @@
+
+skeleton.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lizi_00000
+  rotate: false
+  xy: 2, 2
+  size: 83, 84
+  orig: 100, 100
+  offset: 9, 9
+  index: -1

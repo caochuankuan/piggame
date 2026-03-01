@@ -1,0 +1,90 @@
+
+spine_duxi.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shanguang
+  rotate: true
+  xy: 224, 21
+  size: 88, 80
+  orig: 92, 84
+  offset: 2, 2
+  index: -1
+yan_00
+  rotate: false
+  xy: 405, 120
+  size: 79, 132
+  orig: 100, 180
+  offset: 7, 10
+  index: -1
+yan_01
+  rotate: false
+  xy: 241, 120
+  size: 80, 132
+  orig: 100, 180
+  offset: 8, 10
+  index: -1
+yan_02
+  rotate: true
+  xy: 306, 36
+  size: 82, 129
+  orig: 100, 180
+  offset: 7, 10
+  index: -1
+yan_03
+  rotate: true
+  xy: 2, 3
+  size: 83, 128
+  orig: 100, 180
+  offset: 8, 10
+  index: -1
+yan_04
+  rotate: true
+  xy: 437, 36
+  size: 82, 126
+  orig: 100, 180
+  offset: 10, 10
+  index: -1
+yan_05
+  rotate: false
+  xy: 323, 120
+  size: 80, 132
+  orig: 100, 180
+  offset: 12, 10
+  index: -1
+yan_06
+  rotate: false
+  xy: 159, 111
+  size: 80, 141
+  orig: 100, 180
+  offset: 10, 10
+  index: -1
+yan_07
+  rotate: false
+  xy: 80, 96
+  size: 77, 156
+  orig: 100, 180
+  offset: 11, 10
+  index: -1
+yan_08
+  rotate: false
+  xy: 2, 88
+  size: 76, 164
+  orig: 100, 180
+  offset: 10, 14
+  index: -1
+yan_09
+  rotate: false
+  xy: 486, 124
+  size: 79, 128
+  orig: 100, 180
+  offset: 8, 14
+  index: -1
+zhongzi7
+  rotate: false
+  xy: 132, 2
+  size: 90, 92
+  orig: 90, 92
+  offset: 0, 0
+  index: -1

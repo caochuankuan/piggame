@@ -1,0 +1,83 @@
+
+two.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20240717-101342
+  rotate: true
+  xy: 2, 367
+  size: 62, 279
+  orig: 70, 301
+  offset: 4, 14
+  index: -1
+luoji4_0
+  rotate: true
+  xy: 2, 298
+  size: 67, 237
+  orig: 92, 237
+  offset: 13, 0
+  index: -1
+luoji4_1
+  rotate: true
+  xy: 2, 87
+  size: 69, 221
+  orig: 92, 237
+  offset: 11, 16
+  index: -1
+luoji4_2
+  rotate: true
+  xy: 283, 361
+  size: 68, 225
+  orig: 92, 237
+  offset: 13, 12
+  index: -1
+luoji4_3
+  rotate: true
+  xy: 241, 291
+  size: 68, 229
+  orig: 92, 237
+  offset: 13, 8
+  index: -1
+luoji4_4
+  rotate: true
+  xy: 2, 228
+  size: 68, 225
+  orig: 92, 237
+  offset: 13, 12
+  index: -1
+luoji4_5
+  rotate: true
+  xy: 229, 221
+  size: 68, 232
+  orig: 92, 237
+  offset: 12, 5
+  index: -1
+luoji4_6
+  rotate: true
+  xy: 2, 2
+  size: 74, 232
+  orig: 92, 237
+  offset: 12, 5
+  index: -1
+luoji4_7
+  rotate: true
+  xy: 225, 78
+  size: 71, 232
+  orig: 92, 237
+  offset: 13, 5
+  index: -1
+luoji4_8
+  rotate: true
+  xy: 2, 158
+  size: 68, 221
+  orig: 92, 237
+  offset: 13, 16
+  index: -1
+luoji4_9
+  rotate: true
+  xy: 225, 151
+  size: 68, 231
+  orig: 92, 237
+  offset: 13, 6
+  index: -1

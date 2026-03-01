@@ -1,0 +1,55 @@
+
+zidan.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zd_0
+  rotate: false
+  xy: 212, 4
+  size: 68, 215
+  orig: 113, 237
+  offset: 19, 9
+  index: -1
+zd_1
+  rotate: false
+  xy: 72, 3
+  size: 68, 216
+  orig: 113, 237
+  offset: 19, 8
+  index: -1
+zd_2
+  rotate: false
+  xy: 282, 4
+  size: 68, 215
+  orig: 113, 237
+  offset: 19, 9
+  index: -1
+zd_3
+  rotate: false
+  xy: 142, 3
+  size: 68, 216
+  orig: 113, 237
+  offset: 19, 8
+  index: -1
+zd_4
+  rotate: false
+  xy: 422, 8
+  size: 68, 211
+  orig: 113, 237
+  offset: 19, 13
+  index: -1
+zd_5
+  rotate: false
+  xy: 2, 2
+  size: 68, 217
+  orig: 113, 237
+  offset: 19, 7
+  index: -1
+zd_6
+  rotate: false
+  xy: 352, 4
+  size: 68, 215
+  orig: 113, 237
+  offset: 19, 9
+  index: -1

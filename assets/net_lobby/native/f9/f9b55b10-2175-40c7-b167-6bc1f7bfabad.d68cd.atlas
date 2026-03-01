@@ -1,0 +1,20 @@
+
+skeleton.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img_libao
+  rotate: false
+  xy: 2, 28
+  size: 71, 73
+  orig: 71, 73
+  offset: 0, 0
+  index: -1
+xingguang1
+  rotate: false
+  xy: 2, 2
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1

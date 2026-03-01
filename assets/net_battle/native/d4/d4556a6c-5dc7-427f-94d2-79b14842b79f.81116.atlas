@@ -1,0 +1,167 @@
+
+yuxi.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+06
+  rotate: true
+  xy: 2, 16
+  size: 237, 165
+  orig: 256, 168
+  offset: 8, 3
+  index: -1
+玉玺/star_0
+  rotate: true
+  xy: 734, 6
+  size: 66, 65
+  orig: 80, 80
+  offset: 8, 8
+  index: -1
+玉玺/star_1
+  rotate: true
+  xy: 659, 2
+  size: 66, 73
+  orig: 80, 80
+  offset: 8, 4
+  index: -1
+玉玺/star_2
+  rotate: true
+  xy: 577, 2
+  size: 66, 80
+  orig: 80, 80
+  offset: 8, 0
+  index: -1
+玉玺/star_3
+  rotate: true
+  xy: 740, 106
+  size: 69, 60
+  orig: 80, 80
+  offset: 7, 10
+  index: -1
+玉玺/star_4
+  rotate: true
+  xy: 801, 33
+  size: 71, 50
+  orig: 80, 80
+  offset: 5, 17
+  index: -1
+玉玺/star_5
+  rotate: true
+  xy: 853, 71
+  size: 71, 48
+  orig: 80, 80
+  offset: 4, 18
+  index: -1
+玉玺/star_6
+  rotate: false
+  xy: 742, 206
+  size: 78, 47
+  orig: 80, 80
+  offset: 1, 18
+  index: -1
+玉玺/star_7
+  rotate: false
+  xy: 475, 4
+  size: 54, 37
+  orig: 80, 80
+  offset: 13, 23
+  index: -1
+玉玺/yanwu_0
+  rotate: false
+  xy: 853, 18
+  size: 48, 51
+  orig: 160, 160
+  offset: 40, 28
+  index: -1
+玉玺/yanwu_1
+  rotate: true
+  xy: 668, 177
+  size: 76, 72
+  orig: 160, 160
+  offset: 32, 28
+  index: -1
+玉玺/yanwu_10
+  rotate: true
+  xy: 376, 35
+  size: 110, 97
+  orig: 160, 160
+  offset: 20, 32
+  index: -1
+玉玺/yanwu_11
+  rotate: false
+  xy: 577, 70
+  size: 81, 85
+  orig: 160, 160
+  offset: 50, 43
+  index: -1
+玉玺/yanwu_12
+  rotate: false
+  xy: 660, 74
+  size: 78, 81
+  orig: 160, 160
+  offset: 52, 45
+  index: -1
+玉玺/yanwu_13
+  rotate: false
+  xy: 802, 144
+  size: 57, 60
+  orig: 160, 160
+  offset: 71, 60
+  index: -1
+玉玺/yanwu_2
+  rotate: false
+  xy: 577, 157
+  size: 89, 96
+  orig: 160, 160
+  offset: 28, 29
+  index: -1
+玉玺/yanwu_3
+  rotate: false
+  xy: 478, 155
+  size: 97, 98
+  orig: 160, 160
+  offset: 25, 29
+  index: -1
+玉玺/yanwu_4
+  rotate: true
+  xy: 475, 43
+  size: 102, 100
+  orig: 160, 160
+  offset: 22, 29
+  index: -1
+玉玺/yanwu_5
+  rotate: true
+  xy: 375, 147
+  size: 106, 101
+  orig: 160, 160
+  offset: 20, 29
+  index: -1
+玉玺/yanwu_6
+  rotate: true
+  xy: 272, 144
+  size: 109, 101
+  orig: 160, 160
+  offset: 19, 29
+  index: -1
+玉玺/yanwu_7
+  rotate: true
+  xy: 273, 33
+  size: 109, 101
+  orig: 160, 160
+  offset: 19, 29
+  index: -1
+玉玺/yanwu_8
+  rotate: true
+  xy: 169, 30
+  size: 109, 102
+  orig: 160, 160
+  offset: 19, 29
+  index: -1
+玉玺/yanwu_9
+  rotate: true
+  xy: 169, 141
+  size: 112, 101
+  orig: 160, 160
+  offset: 18, 30
+  index: -1

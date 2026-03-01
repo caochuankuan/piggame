@@ -1,0 +1,20 @@
+
+Box.png
+size: 174,101
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+001
+  rotate: true
+  xy: 99, 5
+  size: 92, 71
+  orig: 97, 98
+  offset: 2, 8
+  index: -1
+002
+  rotate: false
+  xy: 5, 5
+  size: 90, 92
+  orig: 97, 102
+  offset: 3, 7
+  index: -1

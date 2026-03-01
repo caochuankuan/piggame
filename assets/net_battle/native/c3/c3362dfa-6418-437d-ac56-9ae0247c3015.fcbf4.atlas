@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 274,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L-30-5
+  rotate: false
+  xy: 157, 350
+  size: 96, 182
+  orig: 100, 210
+  offset: 2, 18
+  index: -1
+huo_0
+  rotate: false
+  xy: 129, 7
+  size: 23, 29
+  orig: 150, 150
+  offset: 48, 42
+  index: -1
+huo_1
+  rotate: true
+  xy: 76, 5
+  size: 39, 49
+  orig: 150, 150
+  offset: 43, 37
+  index: -1
+huo_10
+  rotate: false
+  xy: 177, 106
+  size: 78, 68
+  orig: 150, 150
+  offset: 30, 52
+  index: -1
+huo_11
+  rotate: false
+  xy: 82, 48
+  size: 68, 68
+  orig: 150, 150
+  offset: 32, 51
+  index: -1
+huo_12
+  rotate: true
+  xy: 154, 40
+  size: 62, 65
+  orig: 150, 150
+  offset: 35, 50
+  index: -1
+huo_13
+  rotate: false
+  xy: 98, 267
+  size: 34, 33
+  orig: 150, 150
+  offset: 56, 51
+  index: -1
+huo_14
+  rotate: false
+  xy: 156, 9
+  size: 22, 27
+  orig: 150, 150
+  offset: 68, 53
+  index: -1
+huo_15
+  rotate: false
+  xy: 182, 21
+  size: 13, 15
+  orig: 150, 150
+  offset: 75, 59
+  index: -1
+huo_2
+  rotate: true
+  xy: 5, 19
+  size: 52, 67
+  orig: 150, 150
+  offset: 37, 32
+  index: -1
+huo_3
+  rotate: true
+  xy: 5, 75
+  size: 66, 73
+  orig: 150, 150
+  offset: 31, 31
+  index: -1
+huo_4
+  rotate: true
+  xy: 5, 145
+  size: 73, 80
+  orig: 150, 150
+  offset: 29, 29
+  index: -1
+huo_5
+  rotate: true
+  xy: 5, 222
+  size: 78, 89
+  orig: 150, 150
+  offset: 29, 26
+  index: -1
+huo_6
+  rotate: true
+  xy: 157, 266
+  size: 80, 89
+  orig: 150, 150
+  offset: 29, 27
+  index: -1
+huo_7
+  rotate: true
+  xy: 187, 178
+  size: 84, 73
+  orig: 150, 150
+  offset: 28, 43
+  index: -1
+huo_8
+  rotate: false
+  xy: 98, 189
+  size: 85, 73
+  orig: 150, 150
+  offset: 28, 45
+  index: -1
+huo_9
+  rotate: false
+  xy: 89, 120
+  size: 84, 65
+  orig: 150, 150
+  offset: 29, 54
+  index: -1
+shanzi_0
+  rotate: false
+  xy: 5, 304
+  size: 148, 228
+  orig: 200, 248
+  offset: 22, 10
+  index: -1
+star_-6
+  rotate: false
+  xy: 223, 51
+  size: 47, 51
+  orig: 63, 63
+  offset: 8, 7
+  index: -1

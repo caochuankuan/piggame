@@ -1,0 +1,510 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+主塔/zt2_0
+  rotate: true
+  xy: 640, 732
+  size: 86, 101
+  orig: 186, 177
+  offset: 45, 33
+  index: -1
+主塔/zt_0
+  rotate: false
+  xy: 835, 69
+  size: 165, 144
+  orig: 186, 177
+  offset: 11, 7
+  index: -1
+冰/bing_0
+  rotate: true
+  xy: 69, 863
+  size: 40, 66
+  orig: 62, 81
+  offset: 11, 7
+  index: -1
+冰/wu_0
+  rotate: true
+  xy: 540, 448
+  size: 97, 111
+  orig: 160, 160
+  offset: 29, 22
+  index: -1
+冰/wu_12
+  rotate: true
+  xy: 2, 373
+  size: 97, 111
+  orig: 160, 160
+  offset: 29, 22
+  index: -1
+冰/wu_27
+  rotate: true
+  xy: 2, 373
+  size: 97, 111
+  orig: 160, 160
+  offset: 29, 22
+  index: -1
+冰/wu_16
+  rotate: true
+  xy: 115, 356
+  size: 97, 110
+  orig: 160, 160
+  offset: 29, 22
+  index: -1
+冰/wu_20
+  rotate: true
+  xy: 682, 348
+  size: 98, 108
+  orig: 160, 160
+  offset: 28, 22
+  index: -1
+冰/wu_28
+  rotate: true
+  xy: 227, 355
+  size: 97, 111
+  orig: 160, 160
+  offset: 29, 22
+  index: -1
+冰/wu_4
+  rotate: true
+  xy: 571, 348
+  size: 98, 109
+  orig: 160, 160
+  offset: 28, 22
+  index: -1
+冰/wu_8
+  rotate: true
+  xy: 806, 446
+  size: 97, 111
+  orig: 160, 160
+  offset: 29, 22
+  index: -1
+冰/wu_23
+  rotate: true
+  xy: 806, 446
+  size: 97, 111
+  orig: 160, 160
+  offset: 29, 22
+  index: -1
+冰/xh_0
+  rotate: false
+  xy: 2, 873
+  size: 30, 30
+  orig: 40, 40
+  offset: 5, 5
+  index: -1
+圈/quan_0
+  rotate: true
+  xy: 2, 585
+  size: 102, 92
+  orig: 120, 120
+  offset: 9, 14
+  index: -1
+圈/quan_1
+  rotate: false
+  xy: 96, 569
+  size: 102, 92
+  orig: 120, 120
+  offset: 9, 14
+  index: -1
+圈/quan_2
+  rotate: false
+  xy: 200, 552
+  size: 102, 92
+  orig: 120, 120
+  offset: 9, 14
+  index: -1
+圈/quan_3
+  rotate: false
+  xy: 304, 552
+  size: 102, 92
+  orig: 120, 120
+  offset: 9, 14
+  index: -1
+拳头/l_24
+  rotate: false
+  xy: 743, 732
+  size: 86, 86
+  orig: 120, 120
+  offset: 16, 17
+  index: -1
+拳头/quan_0
+  rotate: true
+  xy: 384, 820
+  size: 83, 129
+  orig: 117, 160
+  offset: 20, 16
+  index: -1
+拳头/quan_10
+  rotate: true
+  xy: 130, 753
+  size: 83, 133
+  orig: 117, 160
+  offset: 20, 12
+  index: -1
+拳头/quan_12
+  rotate: true
+  xy: 374, 735
+  size: 83, 139
+  orig: 117, 160
+  offset: 20, 6
+  index: -1
+拳头/quan_14
+  rotate: true
+  xy: 904, 820
+  size: 83, 117
+  orig: 117, 160
+  offset: 20, 28
+  index: -1
+拳头/quan_15
+  rotate: true
+  xy: 515, 735
+  size: 83, 123
+  orig: 117, 160
+  offset: 20, 22
+  index: -1
+拳头/quan_2
+  rotate: true
+  xy: 515, 820
+  size: 83, 125
+  orig: 117, 160
+  offset: 20, 20
+  index: -1
+拳头/quan_4
+  rotate: true
+  xy: 642, 820
+  size: 83, 132
+  orig: 117, 160
+  offset: 20, 13
+  index: -1
+拳头/quan_6
+  rotate: true
+  xy: 776, 820
+  size: 83, 126
+  orig: 117, 160
+  offset: 20, 19
+  index: -1
+拳头/quan_8
+  rotate: true
+  xy: 2, 778
+  size: 83, 126
+  orig: 117, 160
+  offset: 20, 19
+  index: -1
+晕/yun_0
+  rotate: false
+  xy: 214, 838
+  size: 83, 65
+  orig: 131, 110
+  offset: 25, 20
+  index: -1
+晕/yun_1
+  rotate: false
+  xy: 299, 838
+  size: 83, 65
+  orig: 131, 110
+  offset: 29, 22
+  index: -1
+晕/yun_2
+  rotate: false
+  xy: 137, 842
+  size: 75, 61
+  orig: 131, 110
+  offset: 26, 26
+  index: -1
+晕/yun_3
+  rotate: false
+  xy: 265, 752
+  size: 107, 84
+  orig: 131, 110
+  offset: 12, 12
+  index: -1
+毒/du_0
+  rotate: true
+  xy: 831, 731
+  size: 87, 88
+  orig: 109, 160
+  offset: 9, 44
+  index: -1
+毒/du_10
+  rotate: true
+  xy: 186, 663
+  size: 87, 100
+  orig: 109, 160
+  offset: 9, 44
+  index: -1
+毒/du_13
+  rotate: true
+  xy: 288, 646
+  size: 87, 108
+  orig: 109, 160
+  offset: 9, 36
+  index: -1
+毒/du_16
+  rotate: true
+  xy: 398, 646
+  size: 87, 113
+  orig: 109, 160
+  offset: 9, 27
+  index: -1
+毒/du_18
+  rotate: true
+  xy: 639, 643
+  size: 87, 128
+  orig: 109, 160
+  offset: 9, 10
+  index: -1
+毒/du_2
+  rotate: true
+  xy: 921, 731
+  size: 87, 90
+  orig: 109, 160
+  offset: 9, 42
+  index: -1
+毒/du_21
+  rotate: true
+  xy: 513, 646
+  size: 87, 124
+  orig: 109, 160
+  offset: 9, 12
+  index: -1
+毒/du_23
+  rotate: true
+  xy: 769, 642
+  size: 87, 88
+  orig: 109, 160
+  offset: 9, 44
+  index: -1
+毒/du_24
+  rotate: true
+  xy: 859, 642
+  size: 87, 88
+  orig: 109, 160
+  offset: 9, 44
+  index: -1
+毒/du_5
+  rotate: true
+  xy: 2, 689
+  size: 87, 92
+  orig: 109, 160
+  offset: 9, 40
+  index: -1
+毒/du_8
+  rotate: true
+  xy: 96, 664
+  size: 87, 88
+  orig: 109, 160
+  offset: 9, 44
+  index: -1
+火/huo_0
+  rotate: true
+  xy: 409, 453
+  size: 96, 129
+  orig: 135, 160
+  offset: 18, 4
+  index: -1
+火/huo_1
+  rotate: true
+  xy: 549, 547
+  size: 94, 138
+  orig: 135, 160
+  offset: 19, 5
+  index: -1
+火/huo_10
+  rotate: true
+  xy: 689, 546
+  size: 94, 118
+  orig: 135, 160
+  offset: 16, 3
+  index: -1
+火/huo_11
+  rotate: true
+  xy: 284, 454
+  size: 95, 123
+  orig: 135, 160
+  offset: 17, 1
+  index: -1
+火/huo_2
+  rotate: true
+  xy: 809, 545
+  size: 95, 144
+  orig: 135, 160
+  offset: 19, 4
+  index: -1
+火/huo_3
+  rotate: true
+  xy: 2, 472
+  size: 95, 147
+  orig: 135, 160
+  offset: 18, 3
+  index: -1
+火/huo_4
+  rotate: true
+  xy: 653, 448
+  size: 96, 151
+  orig: 135, 160
+  offset: 17, 2
+  index: -1
+火/huo_5
+  rotate: true
+  xy: 740, 241
+  size: 102, 155
+  orig: 135, 160
+  offset: 12, 2
+  index: -1
+火/huo_6
+  rotate: true
+  xy: 2, 148
+  size: 104, 153
+  orig: 135, 160
+  offset: 12, 2
+  index: -1
+火/huo_7
+  rotate: true
+  xy: 349, 246
+  size: 101, 154
+  orig: 135, 160
+  offset: 15, 0
+  index: -1
+火/huo_8
+  rotate: true
+  xy: 408, 551
+  size: 93, 139
+  orig: 135, 160
+  offset: 21, 3
+  index: -1
+火/huo_9
+  rotate: true
+  xy: 151, 455
+  size: 95, 131
+  orig: 135, 160
+  offset: 21, 1
+  index: -1
+火/lizi_0
+  rotate: false
+  xy: 34, 871
+  size: 33, 32
+  orig: 40, 40
+  offset: 2, 4
+  index: -1
+电/dian_0
+  rotate: true
+  xy: 692, 105
+  size: 134, 141
+  orig: 160, 160
+  offset: 13, 15
+  index: -1
+电/dian_10
+  rotate: true
+  xy: 897, 215
+  size: 118, 125
+  orig: 160, 160
+  offset: 27, 24
+  index: -1
+电/dian_12
+  rotate: true
+  xy: 287, 121
+  size: 123, 131
+  orig: 160, 160
+  offset: 12, 23
+  index: -1
+电/dian_14
+  rotate: false
+  xy: 505, 245
+  size: 117, 101
+  orig: 160, 160
+  offset: 22, 32
+  index: -1
+电/dian_16
+  rotate: true
+  xy: 919, 437
+  size: 106, 100
+  orig: 160, 160
+  offset: 26, 32
+  index: -1
+电/dian_2
+  rotate: false
+  xy: 2, 2
+  size: 144, 144
+  orig: 160, 160
+  offset: 11, 6
+  index: -1
+电/dian_4
+  rotate: false
+  xy: 420, 111
+  size: 133, 132
+  orig: 160, 160
+  offset: 13, 19
+  index: -1
+电/dian_6
+  rotate: false
+  xy: 555, 111
+  size: 135, 132
+  orig: 160, 160
+  offset: 11, 18
+  index: -1
+电/dian_8
+  rotate: false
+  xy: 157, 133
+  size: 128, 117
+  orig: 160, 160
+  offset: 17, 18
+  index: -1
+龙绝峰/lj_0
+  rotate: false
+  xy: 2, 270
+  size: 111, 101
+  orig: 143, 120
+  offset: 13, 12
+  index: -1
+龙绝峰/lj_10
+  rotate: false
+  xy: 115, 254
+  size: 116, 99
+  orig: 143, 120
+  offset: 9, 12
+  index: -1
+龙绝峰/lj_12
+  rotate: false
+  xy: 456, 349
+  size: 113, 97
+  orig: 143, 120
+  offset: 11, 12
+  index: -1
+龙绝峰/lj_14
+  rotate: false
+  xy: 910, 335
+  size: 111, 100
+  orig: 143, 120
+  offset: 12, 12
+  index: -1
+龙绝峰/lj_2
+  rotate: false
+  xy: 792, 345
+  size: 116, 99
+  orig: 143, 120
+  offset: 9, 12
+  index: -1
+龙绝峰/lj_4
+  rotate: false
+  xy: 340, 354
+  size: 114, 97
+  orig: 143, 120
+  offset: 11, 12
+  index: -1
+龙绝峰/lj_6
+  rotate: false
+  xy: 233, 252
+  size: 114, 100
+  orig: 143, 120
+  offset: 12, 12
+  index: -1
+龙绝峰/lj_8
+  rotate: false
+  xy: 624, 245
+  size: 114, 101
+  orig: 143, 120
+  offset: 13, 12
+  index: -1

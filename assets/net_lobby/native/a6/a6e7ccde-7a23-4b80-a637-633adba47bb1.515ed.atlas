@@ -1,0 +1,27 @@
+
+skeleton.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img_jiantou
+  rotate: true
+  xy: 24, 30
+  size: 52, 63
+  orig: 52, 63
+  offset: 0, 0
+  index: -1
+img_zuanshi
+  rotate: true
+  xy: 89, 2
+  size: 80, 89
+  orig: 80, 89
+  offset: 0, 0
+  index: -1
+xingguang2
+  rotate: false
+  xy: 2, 62
+  size: 20, 20
+  orig: 22, 22
+  offset: 1, 1
+  index: -1

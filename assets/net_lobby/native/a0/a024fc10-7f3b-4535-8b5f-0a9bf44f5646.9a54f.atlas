@@ -1,0 +1,13 @@
+
+anniusaoguang.png
+size: 22,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zyk_a2
+  rotate: false
+  xy: 2, 2
+  size: 18, 36
+  orig: 20, 38
+  offset: 1, 1
+  index: -1

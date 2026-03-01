@@ -1,0 +1,90 @@
+
+yu.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+鱼/01
+  rotate: false
+  xy: 2, 107
+  size: 139, 145
+  orig: 168, 168
+  offset: 1, 11
+  index: -1
+鱼/yu_0
+  rotate: true
+  xy: 87, 15
+  size: 90, 89
+  orig: 100, 100
+  offset: 7, 7
+  index: -1
+鱼/yu_10
+  rotate: true
+  xy: 219, 163
+  size: 89, 66
+  orig: 100, 100
+  offset: 9, 9
+  index: -1
+鱼/yu_11
+  rotate: false
+  xy: 262, 6
+  size: 89, 63
+  orig: 100, 100
+  offset: 9, 10
+  index: -1
+鱼/yu_13
+  rotate: true
+  xy: 143, 162
+  size: 90, 74
+  orig: 100, 100
+  offset: 9, 8
+  index: -1
+鱼/yu_14
+  rotate: true
+  xy: 2, 14
+  size: 91, 83
+  orig: 100, 100
+  offset: 8, 7
+  index: -1
+鱼/yu_2
+  rotate: false
+  xy: 178, 71
+  size: 89, 89
+  orig: 100, 100
+  offset: 8, 9
+  index: -1
+鱼/yu_3
+  rotate: false
+  xy: 269, 74
+  size: 86, 87
+  orig: 100, 100
+  offset: 9, 10
+  index: -1
+鱼/yu_5
+  rotate: true
+  xy: 287, 170
+  size: 82, 77
+  orig: 100, 100
+  offset: 10, 7
+  index: -1
+鱼/yu_6
+  rotate: false
+  xy: 366, 176
+  size: 81, 76
+  orig: 100, 100
+  offset: 9, 9
+  index: -1
+鱼/yu_7
+  rotate: false
+  xy: 366, 101
+  size: 80, 73
+  orig: 100, 100
+  offset: 10, 9
+  index: -1
+鱼/yu_9
+  rotate: false
+  xy: 178, 2
+  size: 82, 67
+  orig: 100, 100
+  offset: 13, 10
+  index: -1

@@ -1,0 +1,20 @@
+
+skeleton.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhen2_00000
+  rotate: false
+  xy: 5, 50
+  size: 113, 120
+  orig: 120, 120
+  offset: 1, 0
+  index: -1
+zhen_00000
+  rotate: true
+  xy: 5, 5
+  size: 41, 92
+  orig: 55, 110
+  offset: 10, 10
+  index: -1

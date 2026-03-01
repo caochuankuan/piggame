@@ -1,0 +1,48 @@
+
+five.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3
+  rotate: false
+  xy: 2, 236
+  size: 271, 272
+  orig: 279, 279
+  offset: 4, 3
+  index: -1
+8
+  rotate: false
+  xy: 238, 61
+  size: 24, 23
+  orig: 25, 25
+  offset: 0, 1
+  index: -1
+lizi_0
+  rotate: false
+  xy: 264, 65
+  size: 21, 19
+  orig: 35, 35
+  offset: 7, 8
+  index: -1
+sunshine_0
+  rotate: false
+  xy: 2, 2
+  size: 234, 232
+  orig: 280, 280
+  offset: 20, 25
+  index: -1
+taiyang
+  rotate: false
+  xy: 275, 386
+  size: 121, 122
+  orig: 123, 122
+  offset: 1, 0
+  index: -1
+合成 1/0
+  rotate: true
+  xy: 238, 86
+  size: 148, 151
+  orig: 210, 210
+  offset: 31, 29
+  index: -1

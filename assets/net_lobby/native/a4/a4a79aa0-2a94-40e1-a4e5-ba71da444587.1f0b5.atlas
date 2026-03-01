@@ -1,0 +1,27 @@
+
+chuanlian.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20240515-111305
+  rotate: true
+  xy: 202, 145
+  size: 320, 306
+  orig: 320, 306
+  offset: 0, 0
+  index: -1
+20240515-111327
+  rotate: false
+  xy: 2, 2
+  size: 530, 44
+  orig: 530, 44
+  offset: 0, 0
+  index: -1
+p
+  rotate: false
+  xy: 2, 48
+  size: 198, 417
+  orig: 198, 417
+  offset: 0, 0
+  index: -1

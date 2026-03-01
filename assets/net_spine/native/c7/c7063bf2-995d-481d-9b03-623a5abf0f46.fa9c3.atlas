@@ -1,0 +1,139 @@
+
+bag-rabbit.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+backBag
+  rotate: false
+  xy: 2, 435
+  size: 527, 587
+  orig: 527, 587
+  offset: 0, 0
+  index: -1
+dai-A
+  rotate: true
+  xy: 531, 820
+  size: 202, 174
+  orig: 202, 199
+  offset: 0, 25
+  index: -1
+dai-B
+  rotate: true
+  xy: 255, 251
+  size: 182, 577
+  orig: 182, 577
+  offset: 0, 0
+  index: -1
+ear-L
+  rotate: false
+  xy: 707, 882
+  size: 159, 140
+  orig: 161, 142
+  offset: 1, 1
+  index: -1
+ear-R
+  rotate: true
+  xy: 729, 589
+  size: 98, 132
+  orig: 100, 134
+  offset: 1, 1
+  index: -1
+light-1
+  rotate: true
+  xy: 845, 743
+  size: 85, 103
+  orig: 315, 189
+  offset: 0, 76
+  index: -1
+light-2
+  rotate: false
+  xy: 868, 954
+  size: 105, 68
+  orig: 315, 189
+  offset: 64, 0
+  index: -1
+light-3
+  rotate: true
+  xy: 776, 830
+  size: 50, 78
+  orig: 315, 189
+  offset: 182, 16
+  index: -1
+light-4
+  rotate: true
+  xy: 856, 832
+  size: 48, 68
+  orig: 315, 189
+  offset: 18, 28
+  index: -1
+light-5
+  rotate: true
+  xy: 251, 2
+  size: 157, 183
+  orig: 315, 189
+  offset: 150, 0
+  index: -1
+light/1
+  rotate: true
+  xy: 729, 689
+  size: 131, 114
+  orig: 331, 247
+  offset: 0, 1
+  index: -1
+light/2
+  rotate: false
+  xy: 531, 652
+  size: 196, 166
+  orig: 331, 247
+  offset: 0, 0
+  index: -1
+light/3
+  rotate: false
+  xy: 753, 47
+  size: 235, 202
+  orig: 331, 247
+  offset: 9, 4
+  index: -1
+light/4
+  rotate: false
+  xy: 2, 218
+  size: 251, 215
+  orig: 331, 247
+  offset: 30, 21
+  index: -1
+light/5
+  rotate: false
+  xy: 2, 17
+  size: 247, 199
+  orig: 331, 247
+  offset: 63, 48
+  index: -1
+light/6
+  rotate: false
+  xy: 436, 11
+  size: 190, 148
+  orig: 331, 247
+  offset: 138, 82
+  index: -1
+light/7
+  rotate: true
+  xy: 628, 34
+  size: 125, 119
+  orig: 331, 247
+  offset: 206, 125
+  index: -1
+light/8
+  rotate: false
+  xy: 707, 822
+  size: 67, 58
+  orig: 331, 247
+  offset: 258, 186
+  index: -1
+shadow
+  rotate: false
+  xy: 255, 161
+  size: 496, 88
+  orig: 498, 90
+  offset: 1, 1
+  index: -1

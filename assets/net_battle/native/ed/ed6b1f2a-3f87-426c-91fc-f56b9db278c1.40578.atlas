@@ -1,0 +1,230 @@
+
+original-back-red.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beimian_beiBao-body
+  rotate: true
+  xy: 2, 236
+  size: 316, 255
+  orig: 316, 255
+  offset: 0, 0
+  index: -1
+beimian_beiBao-head
+  rotate: true
+  xy: 515, 334
+  size: 259, 126
+  orig: 259, 126
+  offset: 0, 0
+  index: -1
+beimian_beiDai-down
+  rotate: false
+  xy: 777, 65
+  size: 152, 73
+  orig: 152, 74
+  offset: 0, 0
+  index: -1
+beimian_beiDai-up
+  rotate: false
+  xy: 181, 6
+  size: 165, 113
+  orig: 165, 115
+  offset: 0, 1
+  index: -1
+beimian_biZi
+  rotate: true
+  xy: 515, 257
+  size: 75, 156
+  orig: 76, 157
+  offset: 0, 0
+  index: -1
+beimian_body
+  rotate: false
+  xy: 2, 554
+  size: 408, 467
+  orig: 409, 468
+  offset: 0, 1
+  index: -1
+beimian_jiao-L
+  rotate: false
+  xy: 774, 531
+  size: 115, 92
+  orig: 116, 93
+  offset: 0, 0
+  index: -1
+beimian_jiao-R
+  rotate: false
+  xy: 673, 277
+  size: 128, 88
+  orig: 128, 89
+  offset: 0, 0
+  index: -1
+beimian_kou-L
+  rotate: true
+  xy: 847, 4
+  size: 59, 47
+  orig: 59, 48
+  offset: 0, 0
+  index: -1
+beimian_kou-R
+  rotate: true
+  xy: 847, 4
+  size: 59, 47
+  orig: 59, 48
+  offset: 0, 0
+  index: -1
+beimian_pG-L
+  rotate: false
+  xy: 886, 802
+  size: 74, 144
+  orig: 75, 145
+  offset: 0, 0
+  index: -1
+beimian_pG-R
+  rotate: false
+  xy: 810, 801
+  size: 74, 145
+  orig: 75, 145
+  offset: 0, 0
+  index: -1
+beimian_piDai1-L
+  rotate: true
+  xy: 777, 13
+  size: 50, 68
+  orig: 50, 68
+  offset: 0, 0
+  index: -1
+beimian_piDai1-R
+  rotate: true
+  xy: 777, 13
+  size: 50, 68
+  orig: 50, 68
+  offset: 0, 0
+  index: -1
+beimian_piDai2-L
+  rotate: true
+  xy: 774, 432
+  size: 97, 95
+  orig: 97, 95
+  offset: 0, 0
+  index: -1
+beimian_piDai2-R
+  rotate: true
+  xy: 803, 333
+  size: 97, 94
+  orig: 97, 95
+  offset: 0, 1
+  index: -1
+beimian_puGai
+  rotate: false
+  xy: 412, 595
+  size: 294, 139
+  orig: 294, 139
+  offset: 0, 0
+  index: -1
+beimian_shangBi-L
+  rotate: true
+  xy: 406, 128
+  size: 106, 162
+  orig: 106, 162
+  offset: 0, 0
+  index: -1
+beimian_shangBi-R
+  rotate: true
+  xy: 715, 140
+  size: 135, 157
+  orig: 136, 158
+  offset: 0, 0
+  index: -1
+beimian_shou-L
+  rotate: true
+  xy: 2, 2
+  size: 117, 177
+  orig: 117, 177
+  offset: 0, 0
+  index: -1
+beimian_shou-R
+  rotate: false
+  xy: 515, 3
+  size: 167, 123
+  orig: 167, 123
+  offset: 0, 0
+  index: -1
+beimian_shou-a
+  rotate: true
+  xy: 708, 625
+  size: 128, 225
+  orig: 128, 226
+  offset: 0, 1
+  index: -1
+beimian_shouB-L
+  rotate: false
+  xy: 665, 755
+  size: 143, 266
+  orig: 143, 266
+  offset: 0, 0
+  index: -1
+beimian_shouB-R
+  rotate: false
+  xy: 643, 367
+  size: 129, 226
+  orig: 129, 226
+  offset: 0, 0
+  index: -1
+skin-1/beimian_beiBao-body
+  rotate: true
+  xy: 259, 236
+  size: 316, 254
+  orig: 316, 255
+  offset: 0, 1
+  index: -1
+skin-1/beimian_beiBao-head
+  rotate: true
+  xy: 412, 736
+  size: 285, 251
+  orig: 285, 251
+  offset: 0, 0
+  index: -1
+skin-1/beimian_beiDai-down
+  rotate: false
+  xy: 810, 948
+  size: 152, 73
+  orig: 152, 74
+  offset: 0, 0
+  index: -1
+skin-1/beimian_beiDai-up
+  rotate: false
+  xy: 348, 6
+  size: 165, 113
+  orig: 165, 115
+  offset: 0, 1
+  index: -1
+skin-1/erduo-L
+  rotate: false
+  xy: 570, 129
+  size: 143, 126
+  orig: 143, 126
+  offset: 0, 0
+  index: -1
+skin-1/erduo-R
+  rotate: false
+  xy: 684, 2
+  size: 91, 125
+  orig: 91, 125
+  offset: 0, 0
+  index: -1
+skin-1/eyes
+  rotate: false
+  xy: 412, 569
+  size: 71, 24
+  orig: 71, 24
+  offset: 0, 0
+  index: -1
+ying
+  rotate: false
+  xy: 2, 121
+  size: 402, 113
+  orig: 404, 115
+  offset: 1, 1
+  index: -1

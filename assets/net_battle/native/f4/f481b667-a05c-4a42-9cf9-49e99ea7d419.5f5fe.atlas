@@ -1,0 +1,62 @@
+
+BossComing.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 545, 185
+  size: 346, 146
+  orig: 350, 151
+  offset: 2, 3
+  index: -1
+2
+  rotate: false
+  xy: 2, 2
+  size: 379, 123
+  orig: 379, 123
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 545, 333
+  size: 398, 170
+  orig: 398, 170
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 2, 127
+  size: 376, 541
+  orig: 376, 579
+  offset: 0, 19
+  index: -1
+cl_29
+  rotate: true
+  xy: 383, 108
+  size: 17, 194
+  orig: 50, 200
+  offset: 17, 4
+  index: -1
+lizi_0
+  rotate: false
+  xy: 383, 64
+  size: 37, 42
+  orig: 50, 50
+  offset: 7, 6
+  index: -1
+quan_25
+  rotate: false
+  xy: 732, 34
+  size: 149, 149
+  orig: 175, 175
+  offset: 13, 13
+  index: -1
+xz_0
+  rotate: false
+  xy: 579, 30
+  size: 151, 153
+  orig: 175, 175
+  offset: 10, 12
+  index: -1

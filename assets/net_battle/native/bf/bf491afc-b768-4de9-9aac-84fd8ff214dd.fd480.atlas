@@ -1,0 +1,97 @@
+
+zs.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cl_0
+  rotate: true
+  xy: 254, 231
+  size: 115, 129
+  orig: 130, 145
+  offset: 12, 10
+  index: -1
+cl_1
+  rotate: true
+  xy: 121, 115
+  size: 113, 125
+  orig: 130, 145
+  offset: 13, 11
+  index: -1
+cl_10
+  rotate: true
+  xy: 121, 347
+  size: 117, 131
+  orig: 130, 145
+  offset: 10, 10
+  index: -1
+cl_11
+  rotate: true
+  xy: 254, 348
+  size: 116, 131
+  orig: 130, 145
+  offset: 11, 10
+  index: -1
+cl_12
+  rotate: false
+  xy: 387, 334
+  size: 116, 130
+  orig: 130, 145
+  offset: 11, 10
+  index: -1
+cl_2
+  rotate: true
+  xy: 248, 2
+  size: 112, 123
+  orig: 130, 145
+  offset: 13, 11
+  index: -1
+cl_3
+  rotate: true
+  xy: 248, 116
+  size: 113, 127
+  orig: 130, 145
+  offset: 12, 10
+  index: -1
+cl_4
+  rotate: true
+  xy: 377, 89
+  size: 114, 125
+  orig: 130, 145
+  offset: 11, 10
+  index: -1
+cl_5
+  rotate: true
+  xy: 121, 230
+  size: 115, 125
+  orig: 130, 145
+  offset: 10, 11
+  index: -1
+cl_6
+  rotate: false
+  xy: 385, 205
+  size: 116, 127
+  orig: 130, 145
+  offset: 10, 11
+  index: -1
+cl_7
+  rotate: false
+  xy: 2, 332
+  size: 117, 132
+  orig: 130, 145
+  offset: 9, 8
+  index: -1
+cl_8
+  rotate: false
+  xy: 2, 199
+  size: 117, 131
+  orig: 130, 145
+  offset: 10, 10
+  index: -1
+cl_9
+  rotate: false
+  xy: 2, 66
+  size: 117, 131
+  orig: 130, 145
+  offset: 10, 10
+  index: -1

@@ -1,0 +1,48 @@
+
+spine_huapen.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huajing
+  rotate: false
+  xy: 159, 75
+  size: 69, 115
+  orig: 69, 115
+  offset: 0, 0
+  index: -1
+huapen
+  rotate: false
+  xy: 2, 84
+  size: 155, 106
+  orig: 157, 108
+  offset: 1, 1
+  index: -1
+nitu
+  rotate: false
+  xy: 2, 36
+  size: 136, 46
+  orig: 138, 48
+  offset: 1, 1
+  index: -1
+yezia
+  rotate: false
+  xy: 140, 37
+  size: 34, 36
+  orig: 36, 38
+  offset: 1, 1
+  index: -1
+yezib
+  rotate: true
+  xy: 140, 2
+  size: 33, 34
+  orig: 35, 36
+  offset: 1, 1
+  index: -1
+yezic
+  rotate: false
+  xy: 176, 39
+  size: 33, 34
+  orig: 35, 36
+  offset: 1, 1
+  index: -1

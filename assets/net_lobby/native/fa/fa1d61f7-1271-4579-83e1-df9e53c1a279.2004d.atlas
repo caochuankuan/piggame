@@ -1,0 +1,34 @@
+
+wupinkuang.png
+size: 64,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cai
+  rotate: false
+  xy: 2, 71
+  size: 22, 67
+  orig: 22, 67
+  offset: 0, 0
+  index: -1
+hong
+  rotate: false
+  xy: 26, 71
+  size: 22, 67
+  orig: 22, 67
+  offset: 0, 0
+  index: -1
+huang
+  rotate: false
+  xy: 2, 2
+  size: 22, 67
+  orig: 22, 67
+  offset: 0, 0
+  index: -1
+zi
+  rotate: false
+  xy: 26, 2
+  size: 22, 67
+  orig: 22, 67
+  offset: 0, 0
+  index: -1

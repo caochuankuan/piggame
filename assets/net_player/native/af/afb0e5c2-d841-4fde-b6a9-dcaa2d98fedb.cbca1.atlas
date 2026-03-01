@@ -1,0 +1,41 @@
+
+spine_snake_card_unlock.png
+size: 346,346
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quan
+  rotate: false
+  xy: 1, 116
+  size: 223, 229
+  orig: 223, 229
+  offset: 0, 0
+  index: -1
+quan2
+  rotate: false
+  xy: 1, 1
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+suo
+  rotate: false
+  xy: 116, 53
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+xian
+  rotate: true
+  xy: 225, 165
+  size: 104, 11
+  orig: 104, 11
+  offset: 0, 0
+  index: -1
+xq1
+  rotate: false
+  xy: 225, 270
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
